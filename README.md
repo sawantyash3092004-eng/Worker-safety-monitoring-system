@@ -394,4 +394,4 @@ For support, questions, or feature requests:
 
 **SafeVision** - *Protecting Workers Through Intelligent Vision*
 
-*Built with love for workplace safety*
+*Built with love for workplace safety*# worker-safety-Monitoring-System
